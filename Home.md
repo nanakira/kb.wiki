@@ -12,11 +12,25 @@
 7. 指摘は人格否定でないことを理解すること
 
 # Tool
+## GitHub
+### プロクシを通して使う
+
+~~~
+$ git config --global http.proxy http://proxy.example.com:8080
+$ git config --global https.proxy http://proxy.example.com:8080
+$ git config --global url."https://".insteadOf git://
+~~~
+
 ## Sublime Text 3
 
 - 矩形選択
   Ctrl + Alt + UP/DOWN
 - アウトライン
+
+## TweetDeck
+### 中華文字の解消
+C:\Program Files\Twitter\TweetDeck\locales\en-US.pak  
+をリネームして再起動
 
 # Web
 
