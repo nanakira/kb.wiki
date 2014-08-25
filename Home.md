@@ -14,11 +14,16 @@
 # Tool
 ## GitHub
 ### プロクシを通して使う
-
 ~~~
 $ git config --global http.proxy http://proxy.example.com:8080
 $ git config --global https.proxy http://proxy.example.com:8080
 $ git config --global url."https://".insteadOf git://
+~~~
+
+### configを見る/編集する
+~~~
+$ git config --list
+$ git config -e --global
 ~~~
 
 ## Sublime Text 3
