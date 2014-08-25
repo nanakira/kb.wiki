@@ -15,6 +15,7 @@
 ## Sublime Text 3
 
 - 矩形選択
+  Ctrl + Alt + UP/DOWN
 - アウトライン
 
 # Web
