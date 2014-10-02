@@ -1,4 +1,4 @@
-調べたもの、知った単語などを雑多にメモるためのwiki
+調べたもの、知った単語などを雑多にメモるよ。
 
 # Dev(General)
 ## コードレビュー７つの秘訣
@@ -12,6 +12,14 @@
 7. 指摘は人格否定でないことを理解すること
 
 # Tool
+## Chocolatey
+### proxyを通して使う
+環境変数HTTP_PROXY, HTTPS_PROXYに設定（無しでもぱっと見動いてるからOKかと思ったらダメだった）
+
+### パッケージのインストール先を指定
+環境変数chocolatey_bin_rootに、フォルダ名（C://とかいらない）を設定。例）ChocoPackages  
+パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。
+
 ## Ruby
 ### gemエラー
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
@@ -31,6 +39,11 @@ $ git config --list
 $ git config -e --global
 ~~~
 
+### ディレクトリ名指定でcloneする
+~~~
+$ git clone git://github.com/xxx/xxx.git myxxx
+~~~
+
 ## Sublime Text 3
 
 - 矩形選択
@@ -41,6 +54,16 @@ $ git config -e --global
 ### 中華文字の解消
 C:\Program Files\Twitter\TweetDeck\locales\en-US.pak  
 をリネームして再起動
+
+# TDD
+## cpputest
+### インストール
+
+1. cygwin インストール
+2. cpputest ダウンロード＆解凍
+3. cpputestフォルダで
+    ./configure; make; make install
+
 
 # Web
 
