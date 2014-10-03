@@ -36,6 +36,15 @@ $ git clone git://github.com/xxx/xxx.git myxxx
   Ctrl + Alt + UP/DOWN
 - アウトライン
 
+# Emacs
+## Key bind
+
+|Short cut |Description|
+|:---------|:----------|
+|C-fbnp    |→←↓↑       |
+|C-v       |Page down  |
+|M-v       |Page up    |
+
 # TweetDeck
 ## 中華文字の解消
 C:\Program Files\Twitter\TweetDeck\locales\en-US.pak  
