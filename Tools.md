@@ -36,14 +36,7 @@ $ git clone git://github.com/xxx/xxx.git myxxx
   Ctrl + Alt + UP/DOWN
 - アウトライン
 
-# Emacs
-## Key bind
-
-|Short cut |Description|
-|:---------|:----------|
-|C-fbnp    |→←↓↑       |
-|C-v       |Page down  |
-|M-v       |Page up    |
+# [[Emacs]]
 
 # TweetDeck
 ## 中華文字の解消
