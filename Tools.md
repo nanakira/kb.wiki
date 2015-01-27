@@ -47,6 +47,8 @@ $ git clone git://github.com/xxx/xxx.git myxxx
 
 # [[Emacs]]
 
+# [[Firefox]]
+
 # TweetDeck
 ## 中華文字の解消
 C:\Program Files\Twitter\TweetDeck\locales\en-US.pak  
