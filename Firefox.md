@@ -7,7 +7,7 @@
 ### Adblock Plus
 
 ## タブ管理
-### Tab Utilities
+### Tab Utilities Lite
 ### Tree Style Tab
 
 ## 検索系
