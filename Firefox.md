@@ -17,6 +17,7 @@
 ## サービス連携
 ### Pocket
 ### Pushbullet
+### Feedly
 
 ## 優先度低
 ### gTranslate
