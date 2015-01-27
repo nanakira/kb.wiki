@@ -1,5 +1,6 @@
-side bar test
+side bar
 
 - [[Home]]
 - [[Tools]]
   - [[Emacs]]
+  - [[Firefox]]
