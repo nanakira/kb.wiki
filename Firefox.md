@@ -17,7 +17,8 @@
 ## サービス連携
 ### Pocket
 ### Pushbullet
-### Feedly
+### Evernote Web Clipper
+### Hatena Bookmark
 
 ## 優先度低
 ### gTranslate
