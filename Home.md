@@ -31,3 +31,13 @@
 ## Octopress
 blogを作るためのJekyllフレームワーク。  
 参考: [Markdownで書いてGitで管理するブログ「Octopress」の始め方](http://tantant.jp/blog/Octopress/installing-octopress/)
+
+## Vagrant
+
+    vagrant init chef/centos-6.5
+
+vagrantfile が生成されるので編集
+
+    config.vm.network "private_network", ip: "192.168.33.10"
+
+ここの行頭の # を削除
