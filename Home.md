@@ -41,3 +41,6 @@ vagrantfile が生成されるので編集
     config.vm.network "private_network", ip: "192.168.33.10"
 
 ここの行頭の # を削除
+
+    vagrant up
+
