@@ -2,6 +2,10 @@
 
 # [[Tools]]
 
+- [[Emacs]]
+- [[Firefox]]
+- [[Sublime Text 3]]
+
 # Dev(General)
 ## コードレビュー７つの秘訣
 
