@@ -4,4 +4,4 @@ side bar
 - [[Tools]]
   - [[Emacs]]
   - [[Firefox]]
-  - [[Sublime Text3]]
+  - [[Sublime Text 3]]
