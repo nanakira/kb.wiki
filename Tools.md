@@ -11,6 +11,16 @@
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
 [「はじめてのRuby on Rails3」サポートページ「DevKitの使い方」](http://supportdoc.net/support-ror3/devkit.html)
 
+# Scala
+## sbt
+### proxyを通して使う
+sbt.bat の
+"%_JAVACMD%"のところを
+~~~
+%_JAVACMD% -Dhttp.proxyHost=proxy.example.com -Dhttp.proxyPort=8080 
+~~~
+にする
+
 # GitHub
 ## プロクシを通して使う
 ~~~
