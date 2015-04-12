@@ -6,6 +6,14 @@
 環境変数chocolatey_bin_rootに、フォルダ名（C://とかいらない）を設定。例）ChocoPackages  
 パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。
 
+# Powershell
+## alias
+
+C:\Users(UserName)\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 に
+~~~
+Set-Alias subl "C:\Program Files\Sublime Text 3\sublime_text.exe"
+~~~
+
 # Ruby
 ## gemエラー
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
