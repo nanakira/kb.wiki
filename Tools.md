@@ -7,6 +7,16 @@
 パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。
 
 # Powershell
+## $profile
+### $profile の場所の確認
+~~~
+> echo $profile
+~~~
+### $profile の再読み込み
+~~~
+> . $profile
+~~~
+
 ## alias
 
 C:\Users(UserName)\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 に
