@@ -27,6 +27,12 @@ Set-Alias subl "C:\Program Files\Sublime Text 3\sublime_text.exe"
 ~~~
 でエイリアスの一覧表示
 
+## Directory short cut
+$profile に
+~~~
+$temp = "C:\temp"
+~~~
+
 # Ruby
 ## gemエラー
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
