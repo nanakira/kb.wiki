@@ -7,12 +7,11 @@
 パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。
 
 # Powershell
-## $profile
-### $profile の場所の確認
+## $profile の場所の確認
 ~~~
 > echo $profile
 ~~~
-### $profile の再読み込み
+## $profile の再読み込み
 ~~~
 > . $profile
 ~~~
@@ -23,6 +22,10 @@ C:\Users(UserName)\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 
 ~~~
 Set-Alias subl "C:\Program Files\Sublime Text 3\sublime_text.exe"
 ~~~
+~~~
+> alias
+~~~
+でエイリアスの一覧表示
 
 # Ruby
 ## gemエラー
