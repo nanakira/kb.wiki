@@ -48,6 +48,27 @@ sbt.bat の
 ~~~
 にする
 
+# Git
+## ログにブランチ名・タグも表示
+~~~
+> git log --decorate
+~~~
+
+## ログをツリー表示
+~~~
+> git log --graph
+~~~
+
+## ログを1行表示
+~~~
+> git log --pretty=short
+~~~
+
+## 過去のコミットにタグをつける
+~~~
+> git tag -a #tag-name# #commit-hash#
+~~~
+
 # GitHub
 ## プロクシを通して使う
 ~~~
