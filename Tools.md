@@ -64,6 +64,16 @@ sbt.bat の
 > git log --pretty=short
 ~~~
 
+## Remote のブランチを Local に Checkout
+Remote のブランチ一覧
+~~~
+> git branch -a
+~~~
+Remote のブランチを checkout
+~~~
+> git checkout -b local_branch_name origin/remote_branch_name
+~~~
+
 ## 過去のコミットにタグをつける
 ~~~
 > git tag -a #tag-name# #commit-hash#
