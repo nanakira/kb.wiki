@@ -74,6 +74,11 @@ Remote のブランチを checkout
 > git checkout -b local_branch_name origin/remote_branch_name
 ~~~
 
+## リポジトリの origin の URL を確認する
+~~~
+> git remote -v
+~~~
+
 ## 過去のコミットにタグをつける
 ~~~
 > git tag -a #tag-name# #commit-hash#
