@@ -75,14 +75,19 @@ Remote のブランチを checkout
 ~~~
 
 ## Branch の削除
-Local の Branch を削除
+### Local の Branch を削除
 ~~~
 > git branch -d local_branch_name
 ~~~
-Remote の Branch を削除
+### Remote の Branch を削除
 ~~~
 > git push origin :remote_branch_name
 ~~~
+これは
+~~~
+> git push origin local_branch_name:remote_branch_name
+~~~
+の local を空で push するという意味。
 
 ## リポジトリの origin の URL を確認する
 ~~~
