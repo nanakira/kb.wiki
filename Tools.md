@@ -1,3 +1,7 @@
+# ConEmu
+## Start up shell の設定
+Setting -> Startup -> Specified named task => {shell}
+
 # Chocolatey
 ## proxyを通して使う
 環境変数HTTP_PROXY, HTTPS_PROXYに設定（無しでもぱっと見動いてるからOKかと思ったらダメだった）
