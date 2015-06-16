@@ -37,6 +37,15 @@ $profile に
 $temp = "C:\temp"
 ~~~
 
+## 画面クリア
+~~~
+> Clear-Host
+~~~
+or
+~~~
+> cls
+~~~
+
 # Ruby
 ## gemエラー
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
