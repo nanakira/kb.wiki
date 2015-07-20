@@ -72,6 +72,11 @@ pip list
 pip freeze
 ~~~
 
+## pywin32
+[pywin32公式](http://sourceforge.net/projects/pywin32/files/pywin32/) からインストーラ落としてインストール  
+Python と Win32/64 があってないとインストールできない
+
+
 # Scala
 ## sbt
 ### proxyを通して使う
