@@ -76,6 +76,9 @@ pip freeze
 [pywin32公式](http://sourceforge.net/projects/pywin32/files/pywin32/) からインストーラ落としてインストール  
 Python と Win32/64 があってないとインストールできない
 
+## py2exe
+[py2exe公式](http://sourceforge.net/projects/py2exe/files/py2exe/) からインストーラ落としてインストール
+
 
 # Scala
 ## sbt
