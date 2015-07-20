@@ -55,7 +55,7 @@ build toolが必要とか言われるときはDevKitを入れる。gemでとっ�
 ## インストール
 
 - [公式](https://www.python.org/downloads/)からインストーラ落としてくる
-- インストールしてパス通す
+- インストールしてパス通す(C:\Python27;C:\Python27\Scripts)
 
 ## pip
 ### インストール
