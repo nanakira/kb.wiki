@@ -51,6 +51,27 @@ or
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
 [「はじめてのRuby on Rails3」サポートページ「DevKitの使い方」](http://supportdoc.net/support-ror3/devkit.html)
 
+# Python
+## インストール
+
+- [公式](https://www.python.org/downloads/)からインストーラ落としてくる
+- インストールしてパス通す
+
+## pip
+### インストール
+- [pip公式](https://pip.pypa.io/en/stable/installing.html) から get-pip.py 落としてきて
+~~~
+python get-pip.py
+~~~
+### 使い方
+~~~
+pip help
+pip install [package_name]
+pip uninstall [package_name]
+pip list
+pip freeze
+~~~
+
 # Scala
 ## sbt
 ### proxyを通して使う
