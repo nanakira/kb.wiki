@@ -141,6 +141,16 @@ Remote のブランチを checkout
 > git tag -a #tag-name# #commit-hash#
 ~~~
 
+## ファイル（フォルダ）を完全に削除する（コミット履歴も削除）
+ファイル
+~~~
+> git filter-branch -f --index-filter 'git rm --ignore-unmatch filename' HEAD
+~~~
+フォルダ
+~~~
+> git filter-branch -f --index-filter 'git rm -rf --ignore-unmatch dirname' HEAD
+~~~
+
 # GitHub
 ## プロクシを通して使う
 ~~~
