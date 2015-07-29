@@ -37,6 +37,11 @@ $profile に
 $temp = "C:\temp"
 ~~~
 
+## Root に移動
+~~~
+cd /
+~~~
+
 ## 画面クリア
 ~~~
 > Clear-Host
