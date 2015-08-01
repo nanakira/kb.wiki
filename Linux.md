@@ -1,6 +1,12 @@
 # Update
 Dash -> コンピューターとオンラインリソースを検索 -> update
 
+# File manager
+## 日本語ディレクトリを英語化
+~~~
+env LANGUAGE=C LC_MESSAGES=C xdg-user-dirs-gtk-update
+~~~
+
 # Dash
 ## 検索結果の広告を無効化
 ~~~
