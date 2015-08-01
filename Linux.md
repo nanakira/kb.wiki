@@ -1,16 +1,20 @@
 # Update
 Dash -> コンピューターとオンラインリソースを検索 -> update
 
-# File manager
+# System
 ## 日本語ディレクトリを英語化
 ~~~
-env LANGUAGE=C LC_MESSAGES=C xdg-user-dirs-gtk-update
+> env LANGUAGE=C LC_MESSAGES=C xdg-user-dirs-gtk-update
+~~~
+## Ctrl+Alt+Delete 有効化
+~~~
+> sudo dpkg-reconfigure keyboard-configuration
 ~~~
 
 # Dash
 ## 検索結果の広告を無効化
 ~~~
-gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', 'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', 'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
+> gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', 'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', 'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
 ~~~
 
 # Firefox
