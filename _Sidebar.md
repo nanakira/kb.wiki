@@ -5,3 +5,4 @@ side bar
   - [[Emacs]]
   - [[Firefox]]
   - [[Sublime Text 3]]
+- [[Linux]]
