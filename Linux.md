@@ -22,7 +22,7 @@ Dash -> コンピューターとオンラインリソースを検索 -> update
 
 # Mozc
 ~~~
-$ sudo apt-get install fcitx-mozc
+$ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 ~~~
 
 # Firefox
