@@ -17,6 +17,14 @@ Dash -> コンピューターとオンラインリソースを検索 -> update
 > gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', 'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', 'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
 ~~~
 
+# Workspace
+システム設定 -> 外観 -> 挙動 -> ワークスペースを有効にする
+
+# Mozc
+~~~
+$ sudo apt-get install fcitx-mozc
+~~~
+
 # Firefox
 ## Backspace で戻るようにする
 about:config -> browser.backspace_action = 0
