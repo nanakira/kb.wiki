@@ -24,6 +24,7 @@ Dash -> コンピューターとオンラインリソースを検索 -> update
 ~~~
 $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 ~~~
+システム設定 -> 言語サポート -> キーボード入力に使うIMシステム -> Fcitx
 
 # Firefox
 ## Backspace で戻るようにする
