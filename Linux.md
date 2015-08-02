@@ -10,6 +10,14 @@ Dash -> コンピューターとオンラインリソースを検索 -> update
 ~~~
 > sudo dpkg-reconfigure keyboard-configuration
 ~~~
+## Japanese team のリポジトリ追加
+~~~
+$ wget -q https://www.ubuntulinux.jp/ubuntu-ja-archive-keyring.gpg -O- | sudo apt-key add -
+$ wget -q https://www.ubuntulinux.jp/ubuntu-jp-ppa-keyring.gpg -O- | sudo apt-key add -
+$ sudo wget https://www.ubuntulinux.jp/sources.list.d/trusty.list -O /etc/apt/sources.list.d/ubuntu-ja.list
+$ sudo apt-get update
+$ sudo apt-get install ubuntu-defaults-ja
+~~~
 
 # Dash
 ## 検索結果の広告を無効化
