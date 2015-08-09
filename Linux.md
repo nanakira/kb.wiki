@@ -38,3 +38,5 @@ $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 ## Backspace で戻るようにする
 about:config -> browser.backspace_action = 0
 
+# Launchy
+コマンドラインランチャ
