@@ -40,3 +40,6 @@ about:config -> browser.backspace_action = 0
 
 # Kupfer
 コマンドラインランチャ
+
+# Clipit
+クリップボード拡張
