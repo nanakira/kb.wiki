@@ -43,3 +43,6 @@ about:config -> browser.backspace_action = 0
 
 # Clipit
 クリップボード拡張
+
+# Meld
+Diff tool
