@@ -65,3 +65,23 @@ sudo apt-get install oracle-java8-installer
 
 # Meld
 Diff tool
+
+# Pebble SDK
+[公式](http://sicklylife.at-ninja.jp/memo/ubuntu1404/settings.html#google_chrome)
+
+1. Download the latest version of the SDK.
+2. Open a terminal window and create a directory to host all Pebble tools:
+~~~
+$ mkdir ~/pebble-dev/
+~~~
+3. Change into that directory and extract the Pebble SDK that you just downloaded:
+~~~
+$ cd ~/pebble-dev/
+$  tar -zxf ~/Downloads/PebbleSDK-3.2.tar.gz
+~~~
+   You should now have the directory ~/pebble-dev/PebbleSDK-3.2 with the SDK files and directories inside it.
+4. Add the pebble tool to your path and reload your shell configuration:
+~~~
+$ echo 'export PATH=~/pebble-dev/PebbleSDK-3.2/bin:$PATH' >> ~/.bash_profile
+$ . ~/.bash_profile
+~~~
