@@ -47,6 +47,8 @@ $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 # Firefox
 ## Backspace で戻るようにする
 about:config -> browser.backspace_action = 0
+## Smooth scroll
+キモいので設定でOFFする
 
 # Kupfer
 コマンドラインランチャ
