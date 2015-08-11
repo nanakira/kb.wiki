@@ -28,6 +28,16 @@ $ sudo apt-get install ubuntu-defaults-ja
 # Workspace
 システム設定 -> 外観 -> 挙動 -> ワークスペースを有効にする
 
+# ppa
+## ppa の追加
+~~~
+sudo add-apt-repository ppa:xxxx
+sudo apt-get update
+~~~
+
+## 登録した ppa の確認
+システム設定 -> ソフトウェアとアップデート -> 他のソフトウェア
+
 # Mozc
 ~~~
 $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
@@ -43,6 +53,13 @@ about:config -> browser.backspace_action = 0
 
 # Clipit
 クリップボード拡張
+
+# Java8
+~~~
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+~~~
 
 # Meld
 Diff tool
