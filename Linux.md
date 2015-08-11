@@ -87,3 +87,7 @@ $ source .env/bin/activate
 $ pip install -r requirements.txt
 $ deactivate
 ~~~
+## Pebble Emulator 依存パッケージのインストール
+~~~
+$ sudo apt-get install libsdl1.2debian libfdt1 libpixman-1-0
+~~~
