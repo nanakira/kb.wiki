@@ -63,6 +63,9 @@ sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ~~~
 
+# Sublime Text
+公式からインストーラ(deb)をダウンロードして実行、ソフトウェアセンターからインストール
+
 # Meld
 Diff tool
 
