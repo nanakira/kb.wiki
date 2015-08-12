@@ -69,6 +69,11 @@ sudo apt-get install oracle-java8-installer
 # Meld
 Diff tool
 
+# Git
+~~~
+$ sudo apt-get install git
+~~~
+
 # Pebble SDK
 詳細は[公式](http://sicklylife.at-ninja.jp/memo/ubuntu1404/settings.html#google_chrome)
 
