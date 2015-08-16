@@ -51,6 +51,7 @@ https://github.com/robbyrussell/oh-my-zsh
 [Zsh 入門者のための超速設定ガイド](http://qiita.com/uasi/items/c4288dd835a65eb9d709)
 ~~~
 # cd した先のディレクトリをディレクトリスタックに追加する
+DIRSTACKSIZE=100
 setopt auto_pushd
 
 # pushd したとき、ディレクトリがすでにスタックに含まれていればスタックに追加しない
