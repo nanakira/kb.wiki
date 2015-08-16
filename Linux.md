@@ -77,6 +77,12 @@ sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ~~~
 
+# NodeJS and npm
+~~~
+$ curl -sL https://deb.nodesource.com/setup | sudo bash -
+$ sudo apt-get install nodejs
+~~~
+
 # Sublime Text
 公式からインストーラ(deb)をダウンロードして実行、ソフトウェアセンターからインストール  
 設定ディレクトリはここ (~/.config/sublime-text-3/Packages/User)
