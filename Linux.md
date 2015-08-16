@@ -44,8 +44,18 @@ $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 ~~~
 システム設定 -> 言語サポート -> キーボード入力に使うIMシステム -> Fcitx
 
-# Oh-my-zsh
+# zsh
+## Oh-my-zsh
 https://github.com/robbyrussell/oh-my-zsh
+## 追加
+[Zsh 入門者のための超速設定ガイド](http://qiita.com/uasi/items/c4288dd835a65eb9d709)
+~~~
+# cd した先のディレクトリをディレクトリスタックに追加する
+setopt auto_pushd
+
+# pushd したとき、ディレクトリがすでにスタックに含まれていればスタックに追加しない
+setopt pushd_ignore_dups
+~~~
 
 # Firefox
 ## Backspace で戻るようにする
