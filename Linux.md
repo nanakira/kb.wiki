@@ -44,6 +44,9 @@ $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 ~~~
 システム設定 -> 言語サポート -> キーボード入力に使うIMシステム -> Fcitx
 
+# Oh-my-zsh
+https://github.com/robbyrussell/oh-my-zsh
+
 # Firefox
 ## Backspace で戻るようにする
 about:config -> browser.backspace_action = 0
