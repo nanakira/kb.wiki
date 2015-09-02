@@ -101,6 +101,11 @@ $ sudo apt-get install git
 % wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
 ~~~
 
+# PostgreSQL
+~~~
+% sudo apt-get install postgresql
+~~~
+
 # Pebble SDK
 詳細は[公式](http://sicklylife.at-ninja.jp/memo/ubuntu1404/settings.html#google_chrome)
 
