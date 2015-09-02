@@ -95,6 +95,12 @@ Diff tool
 $ sudo apt-get install git
 ~~~
 
+# heroku
+[公式](https://toolbelt.heroku.com/)
+~~~
+% wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+~~~
+
 # Pebble SDK
 詳細は[公式](http://sicklylife.at-ninja.jp/memo/ubuntu1404/settings.html#google_chrome)
 
