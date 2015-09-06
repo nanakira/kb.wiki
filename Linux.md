@@ -80,34 +80,46 @@ sudo apt-get install oracle-java8-installer
 # Ruby
 ## rbenv
 [公式](https://github.com/sstephenson/rbenv#installation)
+
 1. Check out rbenv into `~/.rbenv`.
+
     ~~~ sh
     $ git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
     ~~~
+
 2. Add `~/.rbenv/bin` to your `$PATH` for access to the `rbenv`
    command-line utility.
+
     ~~~ sh
     $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.zshrc
     ~~~
+
 3. Add `rbenv init` to your shell to enable shims and autocompletion.
+
     ~~~ sh
     $ echo 'eval "$(rbenv init -)"' >> ~/.zshrc
     ~~~
+
 4. Restart your shell so that PATH changes take effect. (Opening a new
    terminal tab will usually do it.) Now check if rbenv was set up:
+
     ~~~ sh
     $ type rbenv
     #=> "rbenv is a function"
     ~~~
+
 ## ruby-build
 [ビルド環境の準備](https://github.com/sstephenson/ruby-build/wiki#suggested-build-environment)
-    ~~~ sh
-    apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
-    ~~~
+
+~~~ sh
+$ apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
+~~~
+
 ruby-build のインストール
-    ~~~ sh
-    $ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-    ~~~
+
+~~~ sh
+$ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+~~~
 
 # NodeJS and npm
 ~~~
