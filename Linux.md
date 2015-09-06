@@ -125,22 +125,22 @@ $ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-
 
 1. インストール可能なバージョン一覧
 
-~~~ sh
-$ rbenv install -l
-~~~
+    ~~~ sh
+    $ rbenv install -l
+    ~~~
 
 2. 任意のバージョンインストール
 
-~~~ sh
-$ rbenv install 2.0.0-p647
-~~~
+    ~~~ sh
+    $ rbenv install 2.0.0-p647
+    ~~~
 
 3. 使用バージョン指定
 
-~~~ sh
-$ rbenv global xxx
-$ rbenv local xxx
-~~~
+    ~~~ sh
+    $ rbenv global xxx
+    $ rbenv local xxx
+    ~~~
 
 # NodeJS and npm
 ~~~
