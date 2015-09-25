@@ -171,6 +171,13 @@ $ sudo apt-get install git
 % sudo apt-get install postgresql
 ~~~
 
+# SQLite browser
+~~~
+$ sudo add-apt-repository ppa:linuxgndu/sqlitebrowser # リポジトリの登録
+$ sudo apt-get update                                 # リポジトリを追加したので更新
+$ sudo apt-get install -y sqlitebrowser               # SqlibBrowserをインストール
+~~~
+
 # Pebble SDK
 詳細は[公式](http://sicklylife.at-ninja.jp/memo/ubuntu1404/settings.html#google_chrome)
 
