@@ -44,6 +44,11 @@ $ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
 ~~~
 システム設定 -> 言語サポート -> キーボード入力に使うIMシステム -> Fcitx
 
+# Git
+~~~
+$ sudo apt-get install git
+~~~
+
 # zsh
 ## Oh-my-zsh
 https://github.com/robbyrussell/oh-my-zsh
@@ -142,6 +147,13 @@ $ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-
     $ rbenv local xxx
     ~~~
 
+# Ruby on Rails
+
+~~~
+$ gem install rails -v 4.0.5
+~~~
+
+
 # NodeJS and npm
 ~~~
 $ curl -sL https://deb.nodesource.com/setup | sudo bash -
@@ -154,11 +166,6 @@ $ sudo apt-get install nodejs
 
 # Meld
 Diff tool
-
-# Git
-~~~
-$ sudo apt-get install git
-~~~
 
 # heroku
 [公式](https://toolbelt.heroku.com/)
