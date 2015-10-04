@@ -152,6 +152,9 @@ $ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-
 ~~~
 $ gem install rails -v 4.0.5
 ~~~
+~~~
+$ sudo apt-get install libxslt-dev libxml2-dev libsqlite3-dev # Linuxのみ
+~~~
 
 
 # NodeJS and npm
