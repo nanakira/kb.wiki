@@ -35,3 +35,9 @@ Default user: pi password: raspberry
     # Port 22
     Port xxx # (49152-65535)
     PermitRootLogin no # Disable direct login as root
+
+## Update to the latest
+
+    sudo rpi-update
+    sudo apt-get update
+    sudo apt-get upgrade
