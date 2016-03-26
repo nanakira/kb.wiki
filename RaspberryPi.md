@@ -29,3 +29,9 @@ Default user: pi password: raspberry
 
     userdel -r pi
 
+## Change SSH port
+
+    sudo nano /etc/ssh/sshd_config
+    # Port 22
+    Port xxx # (49152-65535)
+    PermitRootLogin no # Disable direct login as root
