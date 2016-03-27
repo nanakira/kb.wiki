@@ -41,3 +41,13 @@ Default user: pi password: raspberry
     sudo rpi-update
     sudo apt-get update
     sudo apt-get upgrade
+
+## Raspi-config
+
+    sudo raspi-config
+
+- Expand file system
+- Change timezone
+- Disable camera
+- Change host name
+- Change memory_split to 16MB (minimum)
