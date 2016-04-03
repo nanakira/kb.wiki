@@ -5,7 +5,6 @@
 # Edit config
 
     $ sudo emacs /etc/motion/motion.conf
-
     width 640  # depends on camera device
     height 480  # depends on camera device
     framerate 25  # depends on camera device
@@ -17,6 +16,27 @@
     ;stream_authentication username:password
     webcontrol_localhost off
 
-    $ sudo emacs /etc/default/motion
+# Test by browser
 
+    $ sudo motion -n
+
+Access http://(Raspberry Pi's IP):8081
+
+Firefox だとそのままアクセスできない？ html をはさむと見える
+
+    <html>
+    <body>
+    <img src="http://192.168.XX:XX:8081">
+    </body>
+    </html>
+
+# Daemonize
+
+    $ sudo emacs /etc/motion/motion.conf
+    daemon on
+
+    $ sudo emacs /etc/default/motion
     start_motion_daemon=yes
+
+    $ sudo service motion start
+    $ sudo service motion stop
