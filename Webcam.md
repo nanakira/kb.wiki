@@ -20,7 +20,7 @@
 
     $ sudo motion -n
 
-Access http://(Raspberry Pi's IP):8081
+Access http://(Raspberry Pi's IP address):8081
 
 Firefox だとそのままアクセスできない？ html をはさむと見える
 
