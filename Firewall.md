@@ -28,6 +28,10 @@ https://cozyattic.wordpress.com/2016/01/08/raspberry-pi-2%E3%81%A7%E9%81%8A%E3%8
     $ sudo ufw allow 8080
     $ sudo ufw allow 8081
     $ sudo ufw allow 80
+    $ sudo ufw allow 137/udp
+    $ sudo ufw allow 138/udp
+    $ sudo ufw allow 139/tcp
+    $ sudo ufw allow 445/tcp
 
 ## Limit invalid access (6 times in 30 sec)
 
