@@ -11,4 +11,5 @@ side bar
   - [[Prolong SD Lifetime]]
   - [[Login by Public Key]]
   - [[Connect via Wireless LAN]]
+  - [[Firewall]]
   - [[Webcam]]
