@@ -6,12 +6,13 @@
     ssh-keygen -i -f id_rsa.pub >> .ssh/authorized_keys
 
 # Change permissions
-- .ssh -> 700
-- authorized_keys -> 600
+
+    $ chmod 700 ~/.ssh
+    $ chmod 600 ~/.ssh/authorized_keys
 
 # Modify sshd_config
 
-    $ sudo /etc/ssh/emacs sshd_config
+    $ sudo emacs /etc/ssh/sshd_config
     ServerKeyBits 1024
     RSAAuthentication yes
     PubkeyAuthentication yes
