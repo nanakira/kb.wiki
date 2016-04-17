@@ -199,3 +199,6 @@ $ git clone git://github.com/xxx/xxx.git myxxx
 C:\Program Files\Twitter\TweetDeck\locales\en-US.pak  
 をリネームして再起動
 
+# PuTTy
+## 色変更
+https://github.com/brantb/solarized/tree/master/putty-colors-solarized
