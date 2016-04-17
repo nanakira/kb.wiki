@@ -6,6 +6,7 @@ side bar
   - [[Firefox]]
   - [[Sublime Text 3]]
 - [[Linux]]
+  - [[Zsh]]
 - [[RaspberryPi]]
   - [[Initial Setting]]
   - [[Prolong SD Lifetime]]
