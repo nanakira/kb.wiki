@@ -7,6 +7,7 @@ side bar
   - [[Sublime Text 3]]
 - [[Linux]]
   - [[Zsh]]
+  - [[Samba]]
 - [[RaspberryPi]]
   - [[Initial Setting]]
   - [[Prolong SD Lifetime]]
