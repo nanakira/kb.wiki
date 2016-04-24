@@ -23,4 +23,7 @@
 
     % sudo smbpasswd -a username
     % sudo service smbd restart
-    
+
+# Auto start up
+
+    % /sbin/chkconfig smbd on
