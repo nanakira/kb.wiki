@@ -23,4 +23,4 @@
 
     % sudo service smbd restart
     
-
+    % sudo smbpasswd -a username
