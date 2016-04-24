@@ -21,6 +21,6 @@
     guest ok = no
     read only = no
 
+    % sudo smbpasswd -a username
     % sudo service smbd restart
     
-    % sudo smbpasswd -a username
