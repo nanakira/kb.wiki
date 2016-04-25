@@ -8,6 +8,7 @@ side bar
 - [[Linux]]
   - [[Zsh]]
   - [[Samba]]
+  - [[nmap]]
 - [[RaspberryPi]]
   - [[Initial Setting]]
   - [[Prolong SD Lifetime]]
