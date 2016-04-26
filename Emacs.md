@@ -28,6 +28,6 @@
 |C-w       |マークからカーソルまでKill |
 |C-y       |Yank            |
 |M-y       |Previous yank   |
-|C-\/      |Undo            |
+|C-/      |Undo            |
 |C-_       |Undo            |
 |C-x u     |Undo            |
