@@ -28,7 +28,7 @@
 |C-w       |マークからカーソルまでKill |
 |C-y       |Yank            |
 |M-y       |Previous yank   |
-|C-/      |Undo            |
+|C-/       |Undo            |
 |C-_       |Undo            |
 |C-x u     |Undo            |
 |C-x C-f   |Find a file     |
@@ -37,3 +37,5 @@
 |C-x C-b   |List buffers    |
 |C-x b     |Switch buffer   |
 |C-z       |Suspend (fg で resume) |
+|M-x       |eXtended commands |
+|C-h m     |Doc for current mode |
