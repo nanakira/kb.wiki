@@ -31,3 +31,8 @@
 |C-/      |Undo            |
 |C-_       |Undo            |
 |C-x u     |Undo            |
+|C-x C-f   |Find a file     |
+|C-x C-s   |Save            |
+|C-x C-b   |List buffers    |
+|C-x b     |Switch buffer   |
+
