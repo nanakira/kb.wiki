@@ -33,6 +33,7 @@
 |C-x u     |Undo            |
 |C-x C-f   |Find a file     |
 |C-x C-s   |Save            |
+|C-x s     |Save some buffers |
 |C-x C-b   |List buffers    |
 |C-x b     |Switch buffer   |
-
+|C-z       |Suspend (fg で resume) |
