@@ -39,6 +39,10 @@
 |C-z       |Suspend (fg で resume) |
 |M-x       |eXtended commands |
 |C-h m     |Doc for current mode |
+|C-x f     |Set fill column (default:70)|
+|M-q       |Fill paragraph  |
+|C-s       |Incremental search (forward) |
+|C-r       |Incremental search (backward) |
 
 # Major modes
 
@@ -46,3 +50,9 @@
 
 - Fundamental
 - text-mode
+
+# Minor modes
+
+    M-x auto-fill-mode
+
+- auto-fill-mode
