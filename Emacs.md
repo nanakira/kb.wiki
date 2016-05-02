@@ -39,3 +39,10 @@
 |C-z       |Suspend (fg で resume) |
 |M-x       |eXtended commands |
 |C-h m     |Doc for current mode |
+
+# Major modes
+
+    M-x text-mode
+
+- Fundamental
+- text-mode
