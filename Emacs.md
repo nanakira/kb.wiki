@@ -43,6 +43,13 @@
 |M-q       |Fill paragraph  |
 |C-s       |Incremental search (forward) |
 |C-r       |Incremental search (backward) |
+|C-x 2     |Split to 2 windows (up/down) |
+|C-x 3     |Split to 2 windows (left/right) |
+|C-M-v     |Scroll other window |
+|C-x o     |Move cursor to other window |
+|C-x 4 C-f |Find file in other window |
+|M-x make-frame | New frame |
+|M-x delete-frame | Delete frame |
 
 # Major modes
 
