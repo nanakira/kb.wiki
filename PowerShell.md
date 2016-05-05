@@ -18,6 +18,12 @@ Set-Alias subl "C:\Program Files\Sublime Text 3\sublime_text.exe"
 ~~~
 でエイリアスの一覧表示
 
+# 余計な Alias の削除
+$profile に下記追加
+
+    del alias:curl
+    del alias:wget
+
 # Directory short cut
 $profile に
 ~~~
