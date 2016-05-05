@@ -54,6 +54,7 @@
 |M-x delete-frame | Delete frame |
 |C-h c (command) | Brief description for (command) |
 |C-h k (command) | Doc for (command) |
+|M-/       |dabbrev-expand  |
 
 # Major modes
 
