@@ -4,6 +4,7 @@ side bar
 - [[Tools]]
   - [[Emacs]]
   - [[Firefox]]
+  - [[PowerShell]]
   - [[Sublime Text 3]]
 - [[Linux]]
   - [[Zsh]]
