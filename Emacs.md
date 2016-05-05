@@ -47,6 +47,7 @@
 |C-u C-r   |Regexp isearch (backward) |
 |M-%       |Replace         |
 |C-M-%     |Regexp replace  |
+|M-s o     |Occur (バッファ内 Grep) |
 |C-x 2     |Split to 2 windows (up/down) |
 |C-x 3     |Split to 2 windows (left/right) |
 |C-M-v     |Scroll other window |
