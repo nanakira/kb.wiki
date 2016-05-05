@@ -10,6 +10,18 @@ Setting -> Startup -> Specified named task => {shell}
 環境変数chocolatey_bin_rootに、フォルダ名（C://とかいらない）を設定。例）ChocoPackages  
 パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。
 
+# Curl
+## Install
+
+    $ choco install curl
+
+PowerShell の Alias に注意
+
+## CA 更新
+
+https://curl.haxx.se/ca/cacert.pem をとってきて
+curl.exe と同じフォルダに curl-ca-bundle.crt として置く
+
 # Ruby
 ## gemエラー
 build toolが必要とか言われるときはDevKitを入れる。gemでとってくるファイルがRubyでなくCで書かれてるとき、ビルドする必要があるので、gem用に用意されたDevKitを入れとくのがよい。  
@@ -148,10 +160,6 @@ $ git clone git://github.com/xxx/xxx.git myxxx
 
 - Table内でTabで自動整形
 - CSV選択して Ctrl+K -> '|' で表に
-
-# [[Emacs]]
-
-# [[Firefox]]
 
 # TweetDeck
 ## 中華文字の解消
