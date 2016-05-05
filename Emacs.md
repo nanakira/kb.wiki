@@ -45,6 +45,8 @@
 |C-r       |Incremental search (backward) |
 |C-u C-s   |Regexp isearch (forward)  |
 |C-u C-r   |Regexp isearch (backward) |
+|M-%       |Replace         |
+|C-M-%     |Regexp replace  |
 |C-x 2     |Split to 2 windows (up/down) |
 |C-x 3     |Split to 2 windows (left/right) |
 |C-M-v     |Scroll other window |
