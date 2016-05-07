@@ -71,3 +71,13 @@
     M-x auto-fill-mode
 
 - auto-fill-mode
+
+# El-get
+
+https://github.com/dimitri/el-get
+
+## Install
+1. [GitHub](https://github.com/dimitri/el-get) から clone する
+2. [TexInfo for Windows](http://gnuwin32.sourceforge.net/packages/texinfo.htm) から Binaries と Dependencies を落として
+適当な場所に置いてパスを通す。 ~/bin/GnuWin32/bin とか。
+3. 
