@@ -72,6 +72,12 @@
 
 - auto-fill-mode
 
+# Setting for Windows
+## GnuTLS support
+
+http://sourceforge.net/projects/ezwinports/files/ から gnutls-3.x.x-w32-bin.zip をダウンロード。
+中の dll を Emacs の bin にコピー（.exe を入れてはいけない）
+
 # El-get
 
 https://github.com/dimitri/el-get
