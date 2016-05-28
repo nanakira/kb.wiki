@@ -6,7 +6,7 @@
 | ------------ | ------- |
 | FireGestures |      |
 | AutoPager    |      |
-| Text Link    |      |
+| NoScript     |      |
 | Adblock Plus |      |
 
 ## タブ管理
