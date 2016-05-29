@@ -1,11 +1,15 @@
 # Commands
 
-| Commands |          Detail         |
-|----------|-------------------------|
-| pwd      | Print Working Directory |
-| finger   | Show user info          |
-| locate   | Search (database based) |
-| find     | Search                  |
+| Commands |                     Detail                     |
+|----------|------------------------------------------------|
+| pwd      | Print Working Directory                        |
+| finger   | Show user info                                 |
+| locate   | Search (database based)                        |
+| find     | Search                                         |
+| awk      | 空白区切りデータ処理を得意とするスクリプト言語 |
+| tr       | 文字の一括変換                                 |
+|          |                                                |
+
 
 # Files
 
@@ -24,11 +28,6 @@
 
 
 # Packages
-## command-not-found
-未インストールコマンド実行時に hint を教えてくれる
-~~~
-# update-command-not-found
-~~~
 
 # Update
 Dash -> コンピューターとオンラインリソースを検索 -> update
