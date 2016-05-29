@@ -1,3 +1,35 @@
+# Commands
+
+| Commands |          Detail         |
+|----------|-------------------------|
+| pwd      | Print Working Directory |
+| finger   | Show user info          |
+| locate   | Search (database based) |
+| find     | Search                  |
+
+# Files
+
+|    Files    |                 Detail                |
+|-------------|---------------------------------------|
+| /etc/passwd | Password, Home directory, Login shell |
+
+# Shell 操作
+## リダイレクト
+### 出力リダイレクト
+">" 実行ごとにファイルを新しく作成（同名は上書き）  
+">>" 既存ファイルに追記
+
+### ヒアドキュメント
+"<<" 複数行入力可能。"<<" に続く文字列を終了文字列とする
+
+
+# Packages
+## command-not-found
+未インストールコマンド実行時に hint を教えてくれる
+~~~
+# update-command-not-found
+~~~
+
 # Update
 Dash -> コンピューターとオンラインリソースを検索 -> update
 
