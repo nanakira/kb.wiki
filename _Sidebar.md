@@ -18,3 +18,4 @@ side bar
   - [[Firewall]]
   - [[Webcam]]
 - [[Electron]]
+- [[CharCode]]
