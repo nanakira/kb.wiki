@@ -6,6 +6,7 @@ side bar
   - [[Firefox]]
   - [[PowerShell]]
   - [[Sublime Text 3]]
+  - [[textlint]]
 - [[Linux]]
   - [[Zsh]]
   - [[Samba]]
