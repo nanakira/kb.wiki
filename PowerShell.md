@@ -2,6 +2,9 @@
 ## 参考
 [PowerShell で Profile を利用して スクリプトの自動読み込みをしてみよう](http://tech.guitarrapc.com/entry/2013/09/23/164357)
 
+## 自分用設定
+[dotfiles/PowerShell](https://github.com/nanakira/dotfiles/tree/master/PowerShell)
+
 ## $profile の場所の確認
 ~~~powershell
 > echo $profile
