@@ -18,3 +18,7 @@ ECMA Script 2015 以降のコードを ECMA Script 5 のコードに変換する
 
 # Webpack
 モジュールバンドラ。複数の JavaScript ファイルの依存関係を解決し、1つのファイルにまとめてくれる。また、loader という仕組みを使うことで、モジュールをバンドルする前に Babel を含むさまざまな変換処理を行ったり、HTML や CSS ファイルを扱ったりすることができる。
+
+    $ ./node_modules/.bin/webpack
+
+    $ ./node_modules/.bin/webpack-dev-server
