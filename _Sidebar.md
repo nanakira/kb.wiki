@@ -18,5 +18,6 @@ side bar
   - [[Connect via Wireless LAN]]
   - [[Firewall]]
   - [[Webcam]]
+- [[Frontend]]
 - [[Electron]]
 - [[CharCode]]
