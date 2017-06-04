@@ -69,12 +69,6 @@ sudo apt-get update
 ## 登録した ppa の確認
 システム設定 -> ソフトウェアとアップデート -> 他のソフトウェア
 
-# Mozc
-~~~
-$ sudo apt-get install fcitx-mozc fcitx-libs-qt5 fcitx-frontend-qt5
-~~~
-システム設定 -> 言語サポート -> キーボード入力に使うIMシステム -> Fcitx
-
 # Git
 ~~~
 $ sudo apt-get install git
