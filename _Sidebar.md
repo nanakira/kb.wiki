@@ -10,6 +10,7 @@ side bar
 - [[Linux]]
   - [[Zsh]]
   - [[Samba]]
+  - [[Apache2]]
   - [[nmap]]
 - [[RaspberryPi]]
   - [[Initial Setting]]
