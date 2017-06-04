@@ -1,3 +1,11 @@
+# Package management
+
+Install したらとりあえず
+
+    M-x package-refresh-contents
+
+でパッケージリストを更新する。
+
 # Key bind
 
 |Short cut |Description     |
