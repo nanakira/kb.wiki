@@ -15,6 +15,9 @@
 | chown    | ファイル・フォルダの所有者変更                     |
 | chgrp    | ファイル・フォルダの所有グループ変更               |
 | id       | ユーザー名･グループ名、ユーザーID、グループIDの確認 |
+| dig      | DNS の確認 (domain information groper)         |
+| ifconfig | ネットワークインタフェースの確認                  |
+
 
 
 
