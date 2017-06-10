@@ -7,6 +7,7 @@ side bar
   - [[PowerShell]]
   - [[Sublime Text 3]]
   - [[textlint]]
+  - [[Wireshark]]
 - [[Linux]]
   - [[Zsh]]
   - [[Samba]]
