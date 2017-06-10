@@ -10,3 +10,6 @@ wireshark グループに追加。
 グループ追加はログオフ後有効。terminal 内で即有効にするには
 
     $ newgrp wireshark
+
+# HTTP stream の追跡
+http のパケットを選択してメニューから [Analyze] -> [Follow] -> [HTTP Stream]
