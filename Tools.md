@@ -8,7 +8,8 @@ Setting -> Startup -> Specified named task => {shell}
 
 ## パッケージのインストール先を指定
 環境変数chocolatey_bin_rootに、フォルダ名（C://とかいらない）を設定。例）ChocoPackages  
-パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。
+パッケージ側に指定がない場合C直下にフォルダ作られちゃうらしい。  
+→ ChocolateyToolsRoot に変わったらしい
 
 # Curl
 ## Install
