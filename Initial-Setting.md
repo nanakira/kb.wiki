@@ -6,8 +6,8 @@
 
 # Connect via ssh
 
-    ping raspberrypi.local
-    ssh XXX.XXX.XXX.XXX
+    ping -4 raspberrypi.local
+    ssh pi@XXX.XXX.XXX.XXX
 
 Default user: pi password: raspberry
 
