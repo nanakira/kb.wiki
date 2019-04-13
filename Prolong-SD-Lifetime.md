@@ -1,6 +1,14 @@
 # Disable swap
 
-    sudo apt-get autoremove -y dphys-swapfile
+    $ sudo swapoff --all
+    $ sudo systemctl stop dphys-swapfile
+    $ sudo systemctl disable dphys-swapfile
+    $ systemctl status dphys-swapfile
+
+反映・確認
+
+    $ sudo shutdown -r now
+    $ free -h
 
 # Use tmpfs
 
