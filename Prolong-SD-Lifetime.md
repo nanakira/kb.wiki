@@ -10,6 +10,8 @@
     $ sudo shutdown -r now
     $ free -h
 
+    $ sudo rm /var/swap
+
 # Use tmpfs
 
     sudo emacs /etc/fstab
