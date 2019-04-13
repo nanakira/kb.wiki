@@ -1,6 +1,6 @@
 # Create RSA key (by e.g. Puttygen)
 # Store pub key at ~/.ssh/authorized_keys on RasPi
-- authorized_keys is FILE, not directory
+authorized_keys is FILE, not directory
 
     local$ scp [-P port] pubkey user@raspberrypi:
     server$ mkdir .ssh
