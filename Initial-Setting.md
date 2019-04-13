@@ -8,8 +8,7 @@
 
 Create file "ssh" at root.
 
-    ping -4 raspberrypi.local
-    ssh pi@XXX.XXX.XXX.XXX
+    ssh pi@raspberrypi.local
 
 Default user: pi password: raspberry
 
