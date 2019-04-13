@@ -22,7 +22,7 @@ Puttyで鍵生成した場合
 # Modify sshd_config
 
     $ sudo emacs /etc/ssh/sshd_config
-    ServerKeyBits 1024
-    RSAAuthentication yes
     PubkeyAuthentication yes
     AuthorizedKeysFile ~/.ssh/authorized_keys
+
+    PasswordAuthentication no
