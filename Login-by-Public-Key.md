@@ -3,8 +3,16 @@
 authorized_keys is FILE, not directory
 
     local$ scp [-P port] pubkey user@raspberrypi:
+
+Puttyで鍵生成した場合
+
+    ssh-keygen -i -f id_rsa.pub >> .ssh/authorized_keys
+
+それ以外の場合
+
     server$ mkdir .ssh
     server$ cat pubkey >> .ssh/authorized_keys
+
 
 # Change permissions
 
