@@ -1,16 +1,23 @@
-    $ lsusb
+Scan SSID
 
-    $ sudo emacs /etc/network/interfaces
+    sudo iwlist wlan0 scan | grep ESSID
 
-    auto wlan0
-    allow-hotplug wlan0
-    #iface wlan0 inet manual
-    iface wlan0 inet dhcp
-    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+Edit wpa_supplicant.conf
 
-    $ sudo sh -c 'wpa_passphrase SSID PASSPHRASE >> /etc/wpa_supplicant/wpa_supplicant.conf'
+    sudo emacs /etc/wpa_supplicant/wpa_supplicant.conf
 
-Delete raw password commented out
+    country=JP
+    network={
+        ssid="ssid"
+        psk="password"
+    }
+
+Restart wlan
 
     $ sudo /etc/init.d/networking restart
+
+Confirm wlan status
+
     $ ifconfig
+
+Check inet / inet6 status
