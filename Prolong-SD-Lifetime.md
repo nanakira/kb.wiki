@@ -24,7 +24,7 @@ dphys-swapfileの自動起動を止める
 
 systemdではいくつかのディレクトリがあらかじめtmpfs化されている。確認
 
-    df
+    $ df
 
     Filesystem     1K-blocks    Used Available Use% Mounted on
     /dev/root      122956388 1440196 116494952   2% /
