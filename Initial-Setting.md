@@ -47,6 +47,7 @@ Default user: pi password: raspberry
     sudo raspi-config
 
 - Expand file system
+- Change Locale: en_GB.UTF-8/ja_JP.EUC-JP/ja_JP.UTF-8(default)
 - Change timezone
 - Disable camera
 - Change host name
